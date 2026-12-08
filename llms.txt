@@ -1,41 +1,44 @@
 # Shristyverse
 
-> Shristyverse GK, in Japan, builds SHINRAI: a local-first AI platform for on-device and on-premises work. ISHIZUE runs models, agents and memory on hardware you control; KOBO plugins are in development.
+> Shristyverse GK is building a local AI platform for teams that work with drawings, reports and internal documents, keeping sources, changes and decisions visible. In development; not distributed externally.
 
-Business: Development of SHINRAI, a local-first AI platform: ISHIZUE, an AI harness, and KOBO, specialist plugins for ISHIZUE.
+Business: Development of SHINRAI, a local-first AI platform: ISHIZUE, an AI harness, and KŌBŌ, specialist plugins for ISHIZUE.
 
-- SHINRAI: From the Japanese word shinrai, trust. The platform as a whole: what we build so that organisations can rely on the AI they work with. ISHIZUE and KOBO are part of it.
-- ISHIZUE: From ishizue, a foundation stone. The AI harness at the base. It brings models, routing, agents, memory and permissions together on hardware the organisation controls.
-- KOBO: From kōbō, a workshop. The plugins we are building in our workshop, to do specialist work on ISHIZUE.
+- SHINRAI: From shinrai, trust. The umbrella for the platform research on this site: how ISHIZUE, KŌBŌ and the compute under them fit together.
+- ISHIZUE: From ishizue, a foundation stone. The AI harness. It coordinates models, tools and the state of a piece of work, and keeps a record of each step.
+- KŌBŌ: From kōbō, a workshop. The family of specialist tools we are building to run on ISHIZUE, one kind of work each.
+- RAVANA: A research track, not a product. Workstation-side inference research: running models on a separately configured workstation, as an optional compute layer under ISHIZUE.
 
-ISHIZUE is developer-preview software. Features marked in testing, in development, exploring or planned are not available yet.
+In development. The software is not currently distributed externally. Statuses on this site describe internal builds.
 
 Contact:
 
-- Sales and partnerships: sales@shristyverse.com
-- General: info@shristyverse.com
-- Support: support@shristyverse.com
+- Research and technical discussions: info@shristyverse.com
+- Collaboration: sales@shristyverse.com
+- Other questions: support@shristyverse.com
 
 ## English pages
 
-- [Home](https://shristyverse.com/en/): Shristyverse GK, in Japan, builds SHINRAI: a local-first AI platform for on-device and on-premises work. ISHIZUE runs models, agents and memory on hardware you control; KOBO plugins are in development.
-- [Products](https://shristyverse.com/en/products/): SHINRAI, the local-first AI platform, and its two parts: ISHIZUE, the AI harness, and KOBO, the plugins. Layers, set-ups, editions and the status of each part.
+- [Home](https://shristyverse.com/en/): Shristyverse GK is building a local AI platform for teams that work with drawings, reports and internal documents, keeping sources, changes and decisions visible. In development; not distributed externally.
+- [Platform](https://shristyverse.com/en/products/): SHINRAI is the umbrella for our local AI platform research: ISHIZUE, the harness that coordinates models, tools and workflow state; KŌBŌ, specialist tools; and RAVANA, research on workstation-side inference. Layers, set-ups and the status of each part.
 - [ISHIZUE](https://shristyverse.com/en/products/ishizue/): How ISHIZUE routes requests to models on an organisation’s own hardware, decides with an auditable engine, shares work between agents and lists its network use.
-- [KOBO](https://shristyverse.com/en/products/kobo/): KOBO: six specialist plugins Shristyverse is building for ISHIZUE, for presentations, spreadsheets, Word documents, PDFs, website reviews and design.
-- [Demos](https://shristyverse.com/en/demos/): Watch ISHIZUE route a request step by step, and see the six desktop tasks being recorded: files, documents, agents, knowledge, schedules and the record.
-- [Use cases](https://shristyverse.com/en/use-cases/): Three illustrative ISHIZUE editions for Japanese organisations: legal, finance and manufacturing. Each shows the modes, skills, knowledge and models we would configure.
-- [Partners](https://shristyverse.com/en/partners/): Bring your AI product to organisations that cannot send their data to the cloud: it joins SHINRAI as an ISHIZUE plugin or an MCP server on their machines.
-- [Company](https://shristyverse.com/en/company/): Shristyverse GK builds SHINRAI, a local-first AI platform with ISHIZUE and KOBO. Mission, company profile, the three names and how to reach us.
-- [Contact](https://shristyverse.com/en/contact/): Write to Shristyverse GK about SHINRAI, ISHIZUE and KOBO: sales and partnerships, general questions, or support. There is no form.
+- [KŌBŌ](https://shristyverse.com/en/products/kobo/): KŌBŌ: six specialist plugins Shristyverse is building for ISHIZUE, for presentations, spreadsheets, Word documents, PDFs, website reviews and design.
+- [Demos](https://shristyverse.com/en/demos/): Illustrative browser demos with fictional data: follow one job from source record to human review, then see how ISHIZUE’s router rules out and ranks models. No model runs on these pages.
+- [Applications](https://shristyverse.com/en/use-cases/): Inspection records to a report draft with evidence, a drawing PDF to an editable 2D artifact, meeting notes to action items: what a person does today, what the software would propose, and what a person still checks.
+- [Research](https://shristyverse.com/en/research/): Dated, reproducible notes from Shristyverse’s local AI research: what each test covers, on which build and sample, what it found and what is still unverified.
+- [Collaboration](https://shristyverse.com/en/partners/): How a tool from another team could join SHINRAI as an ISHIZUE plugin or an MCP server, and what ISHIZUE expects of it. An explanation of possible collaboration, not a list of partners.
+- [Company](https://shristyverse.com/en/company/): Shristyverse GK does local AI research and development in Japan: SHINRAI, with ISHIZUE and KŌBŌ. Mission, company profile, the names and how to reach us.
+- [Contact](https://shristyverse.com/en/contact/): Write to Shristyverse GK about a workflow you work with, for a research or technical discussion. Please send an outline only, never confidential files. There is no form.
 
 ## Japanese pages
 
 - [Home, in Japanese](https://shristyverse.com/ja/): The Home page in Japanese.
-- [Products, in Japanese](https://shristyverse.com/ja/products/): The Products page in Japanese.
+- [Platform, in Japanese](https://shristyverse.com/ja/products/): The Platform page in Japanese.
 - [ISHIZUE, in Japanese](https://shristyverse.com/ja/products/ishizue/): The ISHIZUE page in Japanese.
-- [KOBO, in Japanese](https://shristyverse.com/ja/products/kobo/): The KOBO page in Japanese.
+- [KŌBŌ, in Japanese](https://shristyverse.com/ja/products/kobo/): The KŌBŌ page in Japanese.
 - [Demos, in Japanese](https://shristyverse.com/ja/demos/): The Demos page in Japanese.
-- [Use cases, in Japanese](https://shristyverse.com/ja/use-cases/): The Use cases page in Japanese.
-- [Partners, in Japanese](https://shristyverse.com/ja/partners/): The Partners page in Japanese.
+- [Applications, in Japanese](https://shristyverse.com/ja/use-cases/): The Applications page in Japanese.
+- [Research, in Japanese](https://shristyverse.com/ja/research/): The Research page in Japanese.
+- [Collaboration, in Japanese](https://shristyverse.com/ja/partners/): The Collaboration page in Japanese.
 - [Company, in Japanese](https://shristyverse.com/ja/company/): The Company page in Japanese.
 - [Contact, in Japanese](https://shristyverse.com/ja/contact/): The Contact page in Japanese.
